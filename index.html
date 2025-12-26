@@ -1,0 +1,48 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Glass To-Do List by NirajanG</title>
+    <link rel="stylesheet" href="style.css">
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;600&display=swap" rel="stylesheet">
+</head>
+<body>
+    <!-- This canvas will be our animated background -->
+    <canvas id="particle-canvas"></canvas>
+
+    <!-- NEW: Navbar -->
+    <nav class="navbar">
+        <a href="https://nirajang.com.np" target="_blank" rel="noopener noreferrer" class="navbar-brand">
+           NirajanG
+        </a>
+    </nav>
+
+    <div class="app-container">
+        <header>
+            <h1>My To-Do List</h1>
+        </header>
+        <form id="todo-form">
+            <input type="text" id="todo-input" placeholder="Add a new task..." autocomplete="off">
+            <button type="submit">Add</button>
+        </form>
+        <!-- The 'main' element will now handle the scrolling -->
+        <main id="task-list-container">
+            <ul id="todo-list">
+                <!-- To-Do items will be generated here by JavaScript -->
+            </ul>
+        </main>
+    </div>
+
+    <!-- NEW: Footer -->
+    <footer class="footer">
+        <a href="https://nirajang.com.np" target="_blank" rel="noopener noreferrer" class="footer-credit">
+            &copy; <span id="date"></span> NirajanG. All rights reserved.
+        </a>
+    </footer>
+
+    <script src="script.js"></script>
+</body>
+</html>
